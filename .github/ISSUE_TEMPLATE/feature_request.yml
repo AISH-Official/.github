@@ -1,0 +1,30 @@
+name: Feature request
+description: Morrow 또는 AISH 협업 개선을 제안해 주세요.
+title: "[Feature] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 해결하려는 문제
+      description: 누가 어떤 상황에서 불편한지 설명해 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 제안
+      description: 원하는 사용자 흐름과 완료 조건을 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: safety
+    attributes:
+      label: 건강·AI·개인정보 영향
+      description: 관련이 없다면 "해당 없음"이라고 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 고려한 대안
